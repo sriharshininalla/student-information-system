@@ -1,0 +1,26 @@
+print('==============================')
+print('STUDENT INFORMATION SYSTEM')
+print('==============================')
+print()
+print('Welcome to Student Information System')
+print('Please enter the following details')
+print()
+student_name=input("Enter your Name: ")
+student_age=int(input("Enter your age: "))
+student_college=input('Enter your college name: ')
+student_branch=input('Enter your branch name: ')
+student_cgpa=float(input('Enter your cgpa: '))
+student_dream_job=input('Enter your dream job: ')
+print('Name: ',student_name)
+print('Age: ', student_age)
+print('College: ', student_college)
+print('Branch: ', student_branch)
+print("CGPA: ", student_cgpa)
+print("Dream Job: ",student_dream_job)
+current_year=2026
+birth_year= current_year - student_age
+print('Birth year: ' ,birth_year)
+years_left_to_become_25= 25-student_age
+print('Years Left: ', years_left_to_become_25)
+is_adult= student_age>=18
+print('Adult: ' , is_adult)
